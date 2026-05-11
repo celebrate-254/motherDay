@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>For Mum ❤️</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+      font-family:'Inter',sans-serif;
+      background:linear-gradient(135deg,#0f172a,#1e293b);
+      color:white;
+      overflow-x:hidden;
+    }
+
+    .bg-glow{
+      position:fixed;
+      width:600px;
+      height:600px;
+      border-radius:50%;
+      background:radial-gradient(circle,rgba(236,72,153,.35),transparent 70%);
+      top:-200px;
+      right:-100px;
+      z-index:-1;
+      animation:float 8s ease-in-out infinite alternate;
+    }
+
+    @keyframes float{
+      from{transform:translateY(0)}
+      to{transform:translateY(40px)}
+    }
+
+    header{
+      min-height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      padding:2rem;
+    }
+
+    .hero{
+      max-width:900px;
+    }
+
+    .tag{
+      display:inline-block;
+      padding:.6rem 1rem;
+      border-radius:999px;
+      background:rgba(255,255,255,.08);
+      border:1px solid rgba(255,255,255,.1);
+      color:#f9a8d4;
+      margin-bottom:2rem;
+      backdrop-filter:blur(10px);
+    }
+
+    h1{
+      font-family:'Playfair Display',serif;
+      font-size:clamp(3rem,8vw,6rem);
+      line-height:1.1;
+      margin-bottom:1.5rem;
+    }
+
+    .gradient{
+      background:linear-gradient(to right,#f9a8d4,#c084fc);
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+    }
+
+    .subtitle{
+      color:rgba(255,255,255,.75);
+      font-size:1.2rem;
+      line-height:1.8;
+      max-width:700px;
+      margin:auto;
+    }
+
+    .scroll{
+      margin-top:3rem;
+      opacity:.7;
+      animation:bounce 1.5s infinite;
+    }
+
+    @keyframes bounce{
+      0%,100%{transform:translateY(0)}
+      50%{transform:translateY(10px)}
+    }
+
+    section{
+      padding:6rem 2rem;
+      max-width:1200px;
+      margin:auto;
+    }
+
+    .section-title{
+      font-family:'Playfair Display',serif;
+      font-size:2.5rem;
+      margin-bottom:1rem;
+    }
+
+    .section-desc{
+      color:rgba(255,255,255,.7);
+      line-height:1.8;
+      margin-bottom:3rem;
+    }
+
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:1.5rem;
+    }
+
+    .card{
+      background:rgba(255,255,255,.05);
+      border:1px solid rgba(255,255,255,.08);
+      border-radius:24px;
+      padding:2rem;
+      transition:.4s;
+      backdrop-filter:blur(10px);
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+      background:rgba(255,255,255,.08);
+    }
+
+    .card h3{
+      color:#f9a8d4;
+      margin-bottom:1rem;
+    }
+
+    .timeline{
+      border-left:2px solid rgba(255,255,255,.15);
+      padding-left:2rem;
+      margin-top:2rem;
+    }
+
+    .timeline-item{
+      position:relative;
+      margin-bottom:3rem;
+    }
+
+    .timeline-item::before{
+      content:'';
+      width:16px;
+      height:16px;
+      border-radius:50%;
+      background:#ec4899;
+      position:absolute;
+      left:-2.55rem;
+      top:.3rem;
+      box-shadow:0 0 20px #ec4899;
+    }
+
+    .year{
+      color:#f9a8d4;
+      font-weight:600;
+      margin-bottom:.5rem;
+    }
+
+    .letter{
+      background:rgba(255,255,255,.05);
+      border:1px solid rgba(255,255,255,.08);
+      padding:3rem;
+      border-radius:30px;
+      line-height:2;
+      color:rgba(255,255,255,.85);
+      position:relative;
+      overflow:hidden;
+    }
+
+    .letter::after{
+      content:'❤️';
+      position:absolute;
+      font-size:10rem;
+      opacity:.05;
+      right:20px;
+      bottom:-20px;
+    }
+
+    .final{
+      text-align:center;
+      padding-bottom:8rem;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:2rem;
+      padding:1rem 2rem;
+      border-radius:999px;
+      text-decoration:none;
+      color:white;
+      font-weight:600;
+      background:linear-gradient(to right,#ec4899,#8b5cf6);
+      box-shadow:0 10px 30px rgba(236,72,153,.3);
+      transition:.3s;
+    }
+
+    .btn:hover{
+      transform:scale(1.05);
+    }
+
+    footer{
+      text-align:center;
+      padding:2rem;
+      color:rgba(255,255,255,.5);
+      border-top:1px solid rgba(255,255,255,.08);
+    }
+
+    @media(max-width:768px){
+      .letter{
+        padding:2rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="bg-glow"></div>
+
+  <header>
+    <div class="hero">
+
+      <div class="tag">
+        A digital love letter built with code
+      </div>
+
+      <h1>
+        Happy Mother's Day,<br>
+        <span class="gradient">Mum ❤️</span>
+      </h1>
+
+      <p class="subtitle">
+        Some people build apps.
+        Some build businesses.
+        But today, I built something for the woman who built me.
+      </p>
+
+      <div class="scroll">
+        ↓ Scroll to begin ↓
+      </div>
+
+    </div>
+  </header>
+
+  <section>
+
+    <h2 class="section-title">
+      The Things You Gave Me
+    </h2>
+
+    <p class="section-desc">
+      Before the code, the screens, and the late-night debugging sessions — there was you.
+    </p>
+
+    <div class="grid">
+
+      <div class="card">
+        <h3>Belief</h3>
+        <p>
+          You believed in me before I had achievements,
+          before I had confidence,
+          before I knew what I could become.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Discipline</h3>
+        <p>
+          You taught me consistency.
+          The same consistency that now helps me build and create.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Strength</h3>
+        <p>
+          You carried responsibilities quietly
+          and still made our world feel safe.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Love</h3>
+        <p>
+          The kind that asks for nothing back,
+          but changes everything forever.
+        </p>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <section>
+
+    <h2 class="section-title">
+      A Letter To You
+    </h2>
+
+    <div class="letter">
+
+      Dear Mum,<br><br>
+
+      Technology taught me how to build systems,
+      but you taught me how to build a life.
+      <br><br>
+
+      Every line of code I write carries the discipline you gave me.
+      Every dream I chase carries the courage you planted in me.
+      <br><br>
+
+      Thank you for believing in me before there was proof.
+      <br><br>
+
+      Thank you for loving me in every version of myself.
+      <br><br>
+
+      This website is small compared to everything you have done for me —
+      but it is built with love, gratitude, and a heart that will always be your child.
+      <br><br>
+
+      Happy Mother's Day ❤️
+      <br><br>
+
+      — Your Son
+
+    </div>
+
+  </section>
+
+  <section class="final">
+
+    <h2 class="section-title">
+      One Last Thing...
+    </h2>
+
+    <p class="section-desc">
+      The best project I will ever be part of is being your son.
+    </p>
+
+    <a href="#" class="btn" onclick="showMessage()">
+      Click Me Mum ❤️
+    </a>
+
+  </section>
+
+  <footer>
+    Built with love, memory, and JavaScript.
+  </footer>
+
+  <script>
+    function showMessage(){
+      alert("I love you Mum ❤️ Thank you for everything.");
+    }
+  </script>
+
+</body>
+</html>
